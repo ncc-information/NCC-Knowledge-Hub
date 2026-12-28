@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NCC Photo Gallery</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:#17130c;
+  color:white;
+  font-family:Arial,sans-serif;
+}
+header{
+  background:#1a1a2e;
+  color:#ffd700;
+  text-align:center;
+  padding:25px 10px;
+  border-bottom:3px solid #ffd700;
+}
+header h1{margin:0}
+.container{padding:18px;max-width:1000px;margin:auto}
+h2{color:#ffd700;margin-top:30px}
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:15px;
+}
+.photo{
+  background:#292929;
+  border-radius:12px;
+  overflow:hidden;
+}
+.photo img{
+  width:100%;
+  height:190px;
+  object-fit:cover;
+  display:block;
+}
+.photo p{
+  padding:10px;
+  text-align:center;
+  margin:0;
+}
+.back{
+  display:inline-block;
+  margin:25px 0;
+  background:#ffd700;
+  color:black;
+  padding:12px 22px;
+  border-radius:8px;
+  text-decoration:none;
+  font-weight:bold;
+}
+footer{
+  background:#1a1a2e;
+  text-align:center;
+  padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🎖️ NCC PHOTO GALLERY 🇮🇳</h1>
+<p>Memories • Training • Camps • Activities</p>
+</header>
+
+<div class="container">
+
+<h2>🗺️ Map Reading Training</h2>
+<div class="gallery">
+
+<div class="photo">
+<a href="https://static.mygov.in/indiancc/2021/07/mygov-10000000001541780267-1024x768.jpg" target="_blank">
+<img src="https://static.mygov.in/indiancc/2021/07/mygov-10000000001541780267-1024x768.jpg" alt="NCC Map Reading">
+</a>
+<p>Map Reading Practice</p>
+</div>
+
+</div>
+
+<h2>🏕️ NCC Camps</h2>
+<div class="gallery">
+<div class="photo">
+<img src="https://www.loretodelhi.com/menu/PhotoGallery/DisplayPhotosFull.aspx?ID=ihDV1MsLqTU%3D&type=5ZXfmhcR2yY%3D" alt="NCC Camp Gallery">
+<p>NCC Camp Memories</p>
+</div>
+</div>
+
+<h2>🎖️ Parade and Drill</h2>
+<div class="gallery">
+<div class="photo">
+<img src="https://rieajmer.raj.nic.in/Document/NCC.pdf" alt="NCC Parade">
+<p>NCC Parade Activities</p>
+</div>
+</div>
+
+<a class="back" href="index.html">← Back to Home</a>
+
+</div>
+
+<footer>
+<p>Created by PRINCE GUPTA</p>
+<p>NCC India - Exam & Study Guide</p>
+</footer>
+
+</body>
+</html>
